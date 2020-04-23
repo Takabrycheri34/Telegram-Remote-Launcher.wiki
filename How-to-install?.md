@@ -1,4 +1,3 @@
-# How to install?
 On this page you will find all the information necessary to install the bot at its best!
 ## Installing Python
 Before installing the bot you need to install Python in case it doesn't already have it. The bot has been tested with version 3.8.2 and works correctly, I don't know if with other versions it could ruin something...
